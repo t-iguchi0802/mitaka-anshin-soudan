@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://t-iguchi0802.github.io/mitaka-anshin-soudan/sitemap.xml
